@@ -135,7 +135,7 @@ jobs:
           "$hash  $archive" | Out-File -FilePath "out\$archive.sha256" -Encoding ascii
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.os_name }}-${{ matrix.arch }}
           path: out/*
